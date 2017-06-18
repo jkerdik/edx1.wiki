@@ -1,3 +1,3 @@
-Welcome to the edx1 wiki!
+Welcome to the edx wiki!
 
 Exc 2 submitted by Lina & Evgenia
