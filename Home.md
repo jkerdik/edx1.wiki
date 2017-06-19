@@ -10,7 +10,8 @@ https://public.tableau.com/profile/linakhier#!/vizhome/HW2Part1/IntroductionCour
 
 **Part 2**
 
-In this pie chart you can see the division of the two institutions into course subjects.
+This Pie chart show the distribution of courses by universities
+We can see, that MIT is providing majority of courses on subjects belonging to Science, Technology and Engineering when Harvard focused on humanities topics. Both universities are providing sufficient courses on Government and Health Services. Overall MIT has focused more on Engineering and Computer Sciences while Harvard has focused more on general topics.
 
 https://public.tableau.com/profile/linakhier#!/vizhome/HW2Part2_0/PieChart?publish=yes
 
